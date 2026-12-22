@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Floricitá Café | Poços de Caldas</title>
+<meta name="description" content="Floricitá Café, na Praça Pedro Sanches, em Poços de Caldas. Veja a vitrine e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--esp:#2a1810;--esp2:#1b0f09;--lar:#e8591a;--lar2:#a8380a;--cre:#fbf1e3;--are:#efdcc0;--ver:#2f4a37;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Hind,system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--esp);background:var(--cre);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Chonburi,Georgia,serif;font-weight:400;line-height:1.12}
+a{color:inherit}
+.w{width:100%;max-width:1160px;margin:0 auto;padding:0 var(--m)}
+section{padding:64px 0}
+.rot{display:inline-block;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--lar);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--esp2);border-radius:4px;box-shadow:4px 4px 0 var(--esp2);font-size:1.02rem}
+.btn.cla{background:var(--cre);color:var(--esp)}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:var(--esp2);color:var(--cre);border-bottom:3px solid var(--lar)}
+.bar .w{display:flex;align-items:center;justify-content:space-between;min-height:58px;gap:12px}
+.logo{font-family:Chonburi,serif;font-size:1.25rem;text-decoration:none;color:var(--cre)}
+.logo b{color:var(--lar);font-weight:400}
+.bar .btn{min-height:40px;padding:0 16px;font-size:.92rem;box-shadow:none;border-color:var(--lar)}
+/* topo */
+.topo{background:var(--esp);color:var(--cre);padding:0}
+.topo .g{display:grid;grid-template-columns:minmax(0,1fr);}
+.topo .foto{position:relative;aspect-ratio:4/3.4;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 52px}
+.topo h1{font-size:clamp(2.25rem,9.4vw,3.2rem);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--lar)}
+.topo p{max-width:30em;opacity:.92;margin-bottom:26px}
+.bots{display:flex;flex-wrap:wrap;gap:14px}
+.topo .btn{box-shadow:4px 4px 0 #000}
+/* faixa */
+.faixa{background:var(--lar);color:var(--esp2);padding:0}
+.faixa .w{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-top:22px;padding-bottom:22px}
+.faixa strong{font-family:Chonburi,serif;font-size:2.6rem;line-height:1;font-weight:400}
+.faixa span{font-weight:600;font-size:1.02rem}
+.toldo{height:18px;background:repeating-linear-gradient(90deg,var(--lar) 0 36px,var(--cre) 36px 72px)}
+/* vitrine */
+.vit h2{font-size:clamp(1.9rem,7vw,2.8rem);margin-bottom:10px}
+.vit .intro{max-width:34em;margin-bottom:34px}
+.vit .rot{color:var(--lar2)}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:2px solid var(--esp2);box-shadow:6px 6px 0 var(--lar);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/3.3;overflow:hidden;background:var(--are)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:20px 20px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cb h3{font-size:1.4rem}
+.cb p{flex:1;font-size:.98rem;opacity:.9}
+.cb .btn{align-self:flex-start;min-height:46px;box-shadow:3px 3px 0 var(--esp2)}
+/* a casa */
+.casa{background:var(--ver);color:var(--cre);padding:0}
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr)}
+.casa .foto{aspect-ratio:4/3;overflow:hidden}
+.casa .foto img{width:100%;height:100%;object-fit:cover}
+.casa .tx{padding:44px var(--m) 56px}
+.casa .rot{color:#f3b58f}
+.casa h2{font-size:clamp(1.9rem,7vw,2.7rem);margin-bottom:16px}
+.casa p{max-width:32em;margin-bottom:14px}
+.casa .end{margin-top:22px;padding:16px 18px;border:2px dashed #f3b58f;font-weight:600}
+/* frase */
+.frase{background:var(--are);text-align:left}
+.frase p{font-family:Chonburi,serif;font-size:clamp(1.8rem,7.4vw,3.2rem);line-height:1.18;max-width:17em;color:var(--lar2)}
+/* galeria */
+.gal h2{font-size:clamp(1.9rem,7vw,2.7rem);margin-bottom:26px}
+.gal .rot{color:var(--lar2)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gg figure{aspect-ratio:1/1.1;overflow:hidden;border:2px solid var(--esp2);background:var(--are)}
+.gg figure:nth-child(1),.gg figure:nth-child(4){grid-column:span 2;aspect-ratio:16/10}
+.gg img{width:100%;height:100%;object-fit:cover}
+/* depoimento */
+.dep{background:var(--esp);color:var(--cre)}
+.dep .rot{color:#f3b58f}
+.dep h2{font-size:clamp(1.9rem,7vw,2.7rem);margin-bottom:28px}
+.dep blockquote{background:var(--cre);color:var(--esp);padding:28px 24px;border-left:10px solid var(--lar);max-width:42em}
+.dep blockquote p{font-size:1.12rem;margin-bottom:14px}
+.dep cite{font-style:normal;font-weight:700;color:var(--lar2);display:block}
+/* pedido */
+.ped{background:var(--lar);color:var(--esp2)}
+.ped h2{font-size:clamp(1.9rem,7vw,2.7rem);margin-bottom:10px}
+.ped .rot{color:var(--esp2)}
+form[data-pedido]{background:var(--cre);border:2px solid var(--esp2);box-shadow:6px 6px 0 var(--esp2);padding:24px 20px;margin-top:24px;max-width:640px}
+fieldset{border:0;padding:0;min-width:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font-family:Chonburi,serif;font-size:1.3rem;margin-bottom:12px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 16px;border:2px solid var(--esp2);background:#fff;font-weight:600}
+form label:has(input[type=checkbox]:checked){background:var(--esp);color:var(--cre)}
+form label:has(:focus-visible){outline:3px solid var(--lar2);outline-offset:2px}
+form input[type=text]{border:2px solid var(--esp2);padding:10px 14px;font:inherit;background:#fff;margin:6px 0 16px;border-radius:0}
+form [data-msg]{background:var(--are);padding:14px 16px;font-size:.96rem;margin-bottom:18px;border-left:6px solid var(--lar)}
+form .btn{width:100%;background:var(--esp);}
+/* duvidas */
+.duv h2{font-size:clamp(1.9rem,7vw,2.7rem);margin-bottom:24px}
+.duv details{border-bottom:2px solid var(--esp2);max-width:46em}
+.duv summary{font-weight:700;font-size:1.1rem;padding:8px 0}
+.duv details p{padding:0 0 18px;max-width:38em}
+/* horario */
+.hor{background:var(--esp2);color:var(--cre);padding-bottom:calc(64px + 90px)}
+.hor h2{font-size:clamp(1.9rem,7vw,2.7rem);margin-bottom:24px}
+.hor .rot{color:#f3b58f}
+.hor .g{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%;max-width:440px}
+.hor td{padding:10px 0;border-bottom:1px solid #5a3a2a}
+.hor td:last-child{text-align:right;font-weight:600}
+.hor .btn{margin-top:20px}
+.hor small{display:block;margin-top:34px;opacity:.7}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(260%);transition:transform 260ms cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:4px 4px 0 var(--esp2)}
+@media (min-width:900px){
+ :root{--m:32px}
+ section{padding:96px 0}
+ .topo .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px;align-items:stretch}
+ .topo .tx{order:1;padding:80px 48px 80px max(32px,calc((100vw - 1160px)/2 + 32px));align-self:center}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .casa .g{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch}
+ .casa .foto{aspect-ratio:auto;height:100%}
+ .casa .tx{align-self:center;padding:80px max(32px,calc((100vw - 1160px)/2 + 32px)) 80px 56px}
+ .gg{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gg figure:nth-child(1),.gg figure:nth-child(4){grid-column:span 1;aspect-ratio:1/1.1}
+ .hor .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .hor{padding-bottom:96px}
+ .fixo{display:none}
+}
+</style>
+</head>
+<body>
+<header class="bar"><div class="w"><a class="logo" href="#topo">Floricitá<b>.</b></a><a data-btn data-botao-topo class="btn" href="#pedido">Montar pedido</a></div></header>
+
+<main id="topo">
+<section class="topo"><div class="g">
+ <div class="foto"><img src="img/waffle.jpg" alt="Waffle e cappuccino na mesa do Floricitá Café" fetchpriority="high"></div>
+ <div class="tx">
+  <span class="rot" data-abre="0" style="color:#f3b58f">Praça Pedro Sanches · Poços de Caldas</span>
+  <h1 data-abre="1">Café, waffle e torta <em>na praça.</em></h1>
+  <p data-abre="2">Cappuccino de espuma cremosa, milk-shake com calda de caramelo e uma vitrine cheia de croissants, tortas e bolos. Escolha aqui e peça pelo WhatsApp.</p>
+  <div class="bots" data-cta-topo data-abre="3"><a data-btn class="btn" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn cla" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</div></section>
+
+<div class="faixa"><div class="w"><strong>4,4</strong><span>nota no Google · 630 avaliações de quem já passou por aqui</span></div></div>
+<div class="toldo" aria-hidden="true"></div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <span class="rot">A vitrine</span>
+ <h2>O que você vê, você pede.</h2>
+ <p class="intro">Seis itens que aparecem nas fotos da casa. Toque em pedir e a mensagem já sai pronta no WhatsApp; valores e o que tem hoje a gente passa na conversa.</p>
+ <div class="cards">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/waffle.jpg" alt="Waffle com cappuccino" loading="lazy"></div><div class="cb"><h3>Waffle com cappuccino</h3><p>Waffle redondo no prato cinza, ao lado de um cappuccino de espuma cremosa.</p><a data-btn class="btn pede" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Waffle%20com%20cappuccino.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/shake.jpg" alt="Milk-shake com calda de caramelo" loading="lazy"></div><div class="cb"><h3>Milk-shake com calda de caramelo</h3><p>Copo alto, milk-shake cremoso com a calda de caramelo escorrendo pelo vidro.</p><a data-btn class="btn pede" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Milk-shake%20com%20calda%20de%20caramelo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/croissants.jpg" alt="Croissants da vitrine" loading="lazy"></div><div class="cb"><h3>Croissants da vitrine</h3><p>Croissants dourados na grade da vitrine, perto de bolinhos e biscoitos.</p><a data-btn class="btn pede" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Croissants%20da%20vitrine.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/tortas.jpg" alt="Tortas e bolos da vitrine" loading="lazy"></div><div class="cb"><h3>Tortas e bolos da vitrine</h3><p>Tortas e bolos inteiros e em fatia, na prateleira de baixo da vitrine.</p><a data-btn class="btn pede" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Tortas%20e%20bolos%20da%20vitrine.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/fatia.jpg" alt="Fatia de torta de chocolate" loading="lazy"></div><div class="cb"><h3>Fatia de torta de chocolate</h3><p>Fatia com camadas de chocolate e creme branco, servida no prato com garfo.</p><a data-btn class="btn pede" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Fatia%20de%20torta%20de%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cafes.jpg" alt="Café e chocolate polvilhado" loading="lazy"></div><div class="cb"><h3>Café e chocolate polvilhado</h3><p>Xícara de café com espuma e outra com cacau polvilhado, na mesa de azulejo.</p><a data-btn class="btn pede" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20e%20chocolate%20polvilhado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+
+ </div>
+</div></section>
+
+<section class="casa"><div class="g">
+ <div class="foto" data-entra="foto"><div class="pic" style="height:100%"><img src="img/mesas.jpg" alt="Mesas de madeira e guarda-sóis na calçada, de frente para a praça" loading="lazy"></div></div>
+ <div class="tx">
+  <span class="rot">A casa</span>
+  <h2>Mesa na calçada, de frente para a praça.</h2>
+  <p>O Floricitá fica na Praça Pedro Sanches, no Centro de Poços de Caldas. Tem mesa de madeira com guarda-sol do lado de fora, para um café sem pressa.</p>
+  <p>Quem já foi diz que é um lugar agradável e que o atendimento é bom. Está tudo nas avaliações do Google.</p>
+  <div class="end">Praça Pedro Sanches, Centro<br>Poços de Caldas, MG</div>
+ </div>
+</div></section>
+
+<section class="frase"><div class="w"><p data-palavras>Café quente, doce na vitrine e a praça logo ali.</p></div></section>
+
+<section class="gal"><div class="w">
+ <span class="rot">Da casa</span>
+ <h2>Um pouco do que tem por lá.</h2>
+ <div class="gg"><figure><img src="img/vitrine.jpg" alt="Vitrine com pães, croissants, tortas e bolos" loading="lazy"></figure><figure><img src="img/torradas.jpg" alt="Torradas e bolo no prato, na mesa de azulejo" loading="lazy"></figure><figure><img src="img/mesas.jpg" alt="Mesas de madeira e guarda-sóis na calçada da praça" loading="lazy"></figure><figure><img src="img/cappuccino.jpg" alt="Cappuccino com espuma no pires estampado" loading="lazy"></figure><figure><img src="img/fatia.jpg" alt="Fatia de torta, waffle e croissant na mesa" loading="lazy"></figure><figure><img src="img/croissants.jpg" alt="Croissants e doces na vitrine" loading="lazy"></figure></div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <span class="rot">No Google</span>
+ <h2>Quem deu 5 estrelas.</h2>
+ <blockquote>
+  <p>“A massa do croissant merece destaque: simplesmente perfeita (até melhor da que comi em Paris) — leve, macia por dentro e muito bem preparada.”</p>
+  <p>“A torta holandesa estava deliciosa, muito bem equilibrada, assim como a massa do waffle, que também estava perfeita.”</p>
+  <cite>Júlia R., no Google</cite>
+ </blockquote>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+ <span class="rot">Monte o pedido</span>
+ <h2>Escolha e mande no WhatsApp.</h2>
+ <p>Marque o que você quer. A mensagem se monta sozinha.</p>
+ <form data-pedido="5535997439797" data-oi="Oi, Floricitá! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="waffle" checked>Waffle</label>
+   <label><input type="checkbox" value="cappuccino">Cappuccino</label>
+   <label><input type="checkbox" value="milk-shake com calda de caramelo">Milk-shake com calda de caramelo</label>
+   <label><input type="checkbox" value="croissant">Croissant</label>
+   <label><input type="checkbox" value="uma fatia de torta">Fatia de torta</label>
+   <label><input type="checkbox" value="café ou chocolate quente">Café ou chocolate quente</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Floricitá! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5535997439797" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="w">
+ <span class="rot" style="color:var(--lar2)">Dúvidas</span>
+ <h2>Antes de pedir.</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens no formulário acima ou toque em “Pedir” no item que quiser. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem hoje.</p></details>
+ <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>Segunda a sexta, das 10h às 22h. Sábado, das 8h30 às 22h30. Domingo, das 9h às 22h.</p></details>
+ <details><summary>Onde fica?</summary><p>Na Praça Pedro Sanches, no Centro de Poços de Caldas (MG).</p></details>
+ <details><summary>Tem mesa para sentar?</summary><p>Tem mesas de madeira com guarda-sol na calçada, de frente para a praça.</p></details>
+</div></section>
+
+<section class="hor" id="horario"><div class="w"><div class="g">
+ <div>
+  <span class="rot">Horário e endereço</span>
+  <h2>Passe por aqui.</h2>
+  <p>Praça Pedro Sanches, Centro<br>Poços de Caldas, MG, 37701-004</p>
+  <a data-btn class="btn" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site.%20Voc%C3%AAs%20est%C3%A3o%20abertos%20agora%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
+ </div>
+ <table>
+  <tr><td>Segunda a sexta</td><td>10h às 22h</td></tr>
+  <tr><td>Sábado</td><td>8h30 às 22h30</td></tr>
+  <tr><td>Domingo</td><td>9h às 22h</td></tr>
+ </table>
+</div></div></section>
+</main>
+
+<div class="fixo" id="fixo"><a data-btn class="btn" href="https://wa.me/5535997439797?text=Oi%2C%20Floricit%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
